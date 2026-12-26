@@ -1,0 +1,1 @@
+{"name":"lizi-douyin","version":"0.1.0","description":"抖音解析到 VRC","dsh":{"bundle":{"patch":"./cordis.patch.yml"}},"files":["bridge.py","cordis.patch.yml"]}

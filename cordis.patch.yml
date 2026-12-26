@@ -1,0 +1,11 @@
+- insert:
+    - id: douyin-vrc
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: douyin_vrc
+        transport: stdio
+        command: py
+        args:
+          - '-3'
+          - !!js (process.env.DSH_HOME || process.env.USERPROFILE + '/.dsh') + '/profiles/desktop/node_modules/lizi-douyin/bridge.py'
+        toolCallTimeoutMs: 45000
